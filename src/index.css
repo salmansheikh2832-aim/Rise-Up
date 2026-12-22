@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #13171C;
+  --surface-card: #1D232B;
+  --border-hairline: #2D3642;
+  --accent-orange: #FF5500;
+  --accent-gold: #FFC800;
+  --accent-cyan: #00B4D8;
+  --accent-crimson: #EF4444;
+  --text-primary: #F4F6F8;
+  --text-secondary: #9AA5B4;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.spartan-card {
+  background-color: #1D232B;
+  border: 1px solid #2D3642;
+  border-radius: 14px;
+}
+
+.spartan-card-gold {
+  background: linear-gradient(135deg, rgba(255, 200, 0, 0.08) 0%, #1D232B 65%);
+  border: 1px solid #FFC800;
+  border-radius: 14px;
+  box-shadow: inset 0 0 18px rgba(255, 200, 0, 0.08);
+}
+
+@keyframes floatUpFade {
+  0% { opacity: 0; transform: translateY(10px) scale(0.92); }
+  20% { opacity: 1; transform: translateY(0px) scale(1.05); }
+  100% { opacity: 0; transform: translateY(-28px) scale(1); }
+}
+
+.animate-xp-popup {
+  animation: floatUpFade 1.4s ease-out forwards;
+}
